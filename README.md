@@ -73,8 +73,8 @@ make
 or
 
 ```bash
-gcc server.c -o server -lpthread
-gcc client.c -o client
+gcc server.c csapp.c -o server -lpthread
+gcc client.c csapp.c -o client -lpthread
 ```
 
 ## How to Run
@@ -114,3 +114,11 @@ Start two clients:
 - Add a graphical user interface
 - Improve matchmaking and session management
   
+
+## Credits and Third-Party Code
+
+This project uses the CS:APP3e support library (`csapp.c` and `csapp.h`) from *Computer Systems: A Programmer's Perspective*, Third Edition, by Randal E. Bryant and David R. O'Hallaron.
+
+The library provides networking and systems-programming helper functions used by the client and server implementations. The Tic-Tac-Toe application logic, matchmaking, multithreaded game management, and gameplay implementation were developed independently for this project.
+
+CS:APP resources: https://csapp.cs.cmu.edu/3e/
